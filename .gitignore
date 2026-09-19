@@ -35,3 +35,4 @@ drafts/
 
 # Splunk app build artifacts
 splunk-app/dist/
+graphify-out/

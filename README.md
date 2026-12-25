@@ -29,7 +29,7 @@ One-click into OCI Resource Manager (ORM). After clicking:
 > It is provided **as-is, with no warranty and no official support**. You are
 > responsible for reviewing, testing, securing, and **maintaining the code** in your
 > own tenancy, and for any OCI costs it incurs. If you find a bug or have a fix,
-> please [open an issue](../../issues) or a pull request — community reports are how
+> please [open an issue](https://github.com/adibirzu/oci-splunk/issues) or a pull request — community reports are how
 > this stays healthy.
 
 ## What gets deployed
